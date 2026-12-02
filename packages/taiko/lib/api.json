@@ -6567,27 +6567,27 @@
     ],
     "loc": {
       "start": {
-        "line": 54,
+        "line": 55,
         "column": 0,
-        "index": 1748
+        "index": 1787
       },
       "end": {
-        "line": 63,
+        "line": 64,
         "column": 3,
-        "index": 2404
+        "index": 2443
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 64,
+          "line": 65,
           "column": 0,
-          "index": 2405
+          "index": 2444
         },
         "end": {
-          "line": 96,
+          "line": 97,
           "column": 1,
-          "index": 3616
+          "index": 3655
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -6610,17 +6610,17 @@
       {
         "title": "param",
         "name": "attrValuePairs",
-        "lineNumber": 65
+        "lineNumber": 66
       },
       {
         "title": "param",
         "name": "_options",
-        "lineNumber": 65
+        "lineNumber": 66
       },
       {
         "title": "param",
         "name": "args",
-        "lineNumber": 65,
+        "lineNumber": 66,
         "type": {
           "type": "RestType"
         }
@@ -6667,27 +6667,27 @@
           ],
           "loc": {
             "start": {
-              "line": 75,
+              "line": 76,
               "column": 2,
-              "index": 2858
+              "index": 2897
             },
             "end": {
-              "line": 78,
+              "line": 79,
               "column": 5,
-              "index": 2920
+              "index": 2959
             }
           },
           "context": {
             "loc": {
               "start": {
-                "line": 79,
+                "line": 80,
                 "column": 2,
-                "index": 2923
+                "index": 2962
               },
               "end": {
-                "line": 82,
+                "line": 83,
                 "column": 3,
-                "index": 3034
+                "index": 3073
               }
             },
             "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -6826,27 +6826,27 @@
           ],
           "loc": {
             "start": {
-              "line": 84,
+              "line": 85,
               "column": 2,
-              "index": 3038
+              "index": 3077
             },
             "end": {
-              "line": 89,
+              "line": 90,
               "column": 5,
-              "index": 3396
+              "index": 3435
             }
           },
           "context": {
             "loc": {
               "start": {
-                "line": 90,
+                "line": 91,
                 "column": 2,
-                "index": 3399
+                "index": 3438
               },
               "end": {
-                "line": 95,
+                "line": 96,
                 "column": 3,
-                "index": 3614
+                "index": 3653
               }
             },
             "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -29569,12 +29569,12 @@
       "start": {
         "line": 2917,
         "column": 0,
-        "index": 103960
+        "index": 103957
       },
       "end": {
         "line": 2927,
         "column": 3,
-        "index": 104303
+        "index": 104300
       }
     },
     "context": {
@@ -29582,12 +29582,12 @@
         "start": {
           "line": 2928,
           "column": 0,
-          "index": 104304
+          "index": 104301
         },
         "end": {
           "line": 2940,
           "column": 2,
-          "index": 104741
+          "index": 104738
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
