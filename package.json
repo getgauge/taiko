@@ -11,8 +11,6 @@
   "scripts": {
     "lint:check": "npm run lint:check --workspace=packages/taiko",
     "lint:fix": "npm run lint:fix --workspace=packages/taiko",
-    "doc": "npm run doc --workspace=packages/taiko",
-    "doc:serve": "npm run doc:serve --workspace=packages/taiko",
     "doc:api": "npm run doc:api --workspace=packages/taiko",
     "doc:starlight": "npm run build --workspace=packages/docs",
     "doc:starlight:dev": "npm run dev --workspace=packages/docs",
@@ -22,8 +20,7 @@
     "test:unit:silent": "npm run test:unit:silent --workspace=tests",
     "test:unit": "npm run test:unit --workspace=tests",
     "test": "npm run test --workspace=tests",
-    "test-functional": "npm run test-functional --workspace=tests",
-    "test-docs": "npm run test-docs --workspace=tests"
+    "test-functional": "npm run test-functional --workspace=tests"
   },
   "repository": {
     "type": "git",

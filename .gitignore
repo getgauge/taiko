@@ -62,13 +62,8 @@ tags
 .tool-versions
 
 # Generated documentation and API files
-packages/taiko/docs/site/
-packages/taiko/docs/_site/
-packages/taiko/docs/api.md
-packages/taiko/docs/index.md
 packages/taiko/lib/api.json
 packages/taiko/apis.json
-_site/
 
 
 # Test reports and artifacts
@@ -77,11 +72,6 @@ tests/functional-tests/reports/
 tests/functional-tests/.gauge/
 tests/functional-tests/logs/
 tests/unit-tests/data/*.html
-tests/docs-tests/tmp/
-tests/docs-tests/lib/
-tests/docs-tests/gauge/.vscode/
-tests/docs-tests/gauge/reports/
-tests/docs-tests/gauge/.gauge/
 
 # Generated types testing
 packages/taiko/types/taiko/test/generated
