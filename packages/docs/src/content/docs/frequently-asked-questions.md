@@ -10,6 +10,7 @@ Taiko can be used to automate the latest versions of
 * Microsoft Edge
 * Opera (unverified)
 * Firefox (experimental)
+* [Moli (experimental)](/experimental-features/#moli-support)
 
 The following browsers are NOT supported
 

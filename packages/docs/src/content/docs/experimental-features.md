@@ -20,6 +20,52 @@ A few known issues
 * `file:// protocol` does not emit events
 * `waitFoNavigation` does not wait for network calls and frame loads
 
+## Moli support
+
+Taiko can connect to a local [Moli](https://github.com/lexmount/moli) browser with `openBrowser({ host, port })`. This support is experimental. The example adds a task to [Taiko’s Todo app](https://todo.taiko.dev) and checks that it appears in the list.
+
+Start Moli with real-time layout and resource loading enabled:
+
+```sh
+moli serve --host 127.0.0.1 --port 9333 --realtime --resource
+```
+
+In another terminal, install Taiko in your example directory. Skip the Chromium download since Moli is already running:
+
+```sh
+TAIKO_SKIP_CHROMIUM_DOWNLOAD=true npm install --save-dev taiko@1.5.2
+```
+
+Save this script as `moli-todo.cjs`:
+
+```js
+const assert = require('node:assert/strict');
+const {
+  openBrowser, closeBrowser, goto, write, into, textBox, press, $
+} = require('taiko');
+
+async function testTodo() {
+  await openBrowser({ host: '127.0.0.1', port: 9333 });
+  try {
+    await goto('https://todo.taiko.dev');
+    const task = `Try Taiko with Moli ${Date.now()}`;
+    await write(task, into(textBox('What needs to be done?')));
+    await press('Tab'); // The Todo app saves the task when the input loses focus.
+    assert.ok((await $('.todo-list').text()).includes(task), 'Expected the task in the list');
+    console.log('Todo added');
+  } finally {
+    await closeBrowser();
+  }
+}
+
+testTodo().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
+```
+
+Run `node moli-todo.cjs`. A passing run prints `Todo added`.
+
 ## TypeScript Support
 
 When using Gauge together with Taiko with [gauge-ts](https://github.com/BugDiver/gauge-ts/) 
