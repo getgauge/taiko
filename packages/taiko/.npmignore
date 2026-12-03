@@ -1,4 +1,3 @@
-docs/*
 ../../tests/*
 build/*
 .idea
@@ -8,7 +7,6 @@ biome.jsonc
 .eslint*
 .gitattributes
 .prettier*
-.eleventy*
 .vscode
 ../../.github
 ../../azure-pipelines.yml

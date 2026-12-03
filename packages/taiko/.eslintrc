@@ -9,9 +9,7 @@
   "ignorePatterns": [
     ".local-chromium",
     "node_modules/",
-    "test/functional-tests/reports/",
-    "test/docs-tests/gauge/reports/",
-    "docs"
+    "test/functional-tests/reports/"
   ],
   "extends": [
     "eslint:recommended",
