@@ -12,11 +12,11 @@
   },
   "devDependencies": {
     "adm-zip": "^0.6.1",
-    "chai": "^4.3.7",
-    "chai-as-promised": "^7.1.1",
+    "chai": "^6.3.0",
+    "chai-as-promised": "^8.0.2",
     "mocha": "^12.0.3",
     "rewire": "^9.0.1",
-    "sinon": "^15.0.1",
+    "sinon": "^22.1.0",
     "taiko": "*"
   },
   "author": "getgauge",

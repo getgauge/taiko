@@ -14,12 +14,12 @@
   },
   "devDependencies": {
     "@getgauge/cli": "latest",
+    "@types/node": "^26.6.11",
     "gauge-ts": "^0.3.6",
     "taiko": "file:../..",
+    "the-internet-express": "git+https://github.com/getgauge-contrib/the-internet-express.git",
     "ts-node": "^10.9.2",
-    "typescript": "^5.4.5",
-    "@types/node": "latest",
-    "the-internet-express": "git+https://github.com/getgauge-contrib/the-internet-express.git"
+    "typescript": "^5.9.3"
   },
   "allowScripts": {
     "@getgauge/cli": true

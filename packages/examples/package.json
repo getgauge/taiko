@@ -24,6 +24,6 @@
     "taiko": "*"
   },
   "devDependencies": {
-    "chai": "^4.2.0"
+    "chai": "^6.3.0"
   }
 }

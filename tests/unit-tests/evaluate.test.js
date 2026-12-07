@@ -13,7 +13,7 @@ const {
   setConfig,
 } = require("taiko");
 const chai = require("chai");
-const chaiAsPromised = require("chai-as-promised");
+const chaiAsPromised = require("chai-as-promised").default;
 chai.use(chaiAsPromised);
 const expect = chai.expect;
 const testName = "Evaluate";

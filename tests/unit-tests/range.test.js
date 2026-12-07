@@ -2,7 +2,7 @@ const chai = require("chai");
 const expect = chai.expect;
 const sinon = require("sinon");
 const { descEvent } = require("taiko/lib/eventBus");
-const chaiAsPromised = require("chai-as-promised");
+const chaiAsPromised = require("chai-as-promised").default;
 chai.use(chaiAsPromised);
 const {
   openBrowser,

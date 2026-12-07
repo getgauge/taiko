@@ -1,7 +1,7 @@
 const chai = require("chai");
 const rewire = require("rewire");
 const expect = chai.expect;
-const chaiAsPromissed = require("chai-as-promised");
+const chaiAsPromissed = require("chai-as-promised").default;
 chai.use(chaiAsPromissed);
 
 describe("Fetch Handler", () => {
