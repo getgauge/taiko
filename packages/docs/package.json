@@ -11,8 +11,8 @@
     "generate:api": "npm --prefix ../taiko run doc:api && node scripts/generate-api-docs.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.8",
-    "astro": "^7.4.4",
-    "sharp": "^0.35.5"
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
   }
 }

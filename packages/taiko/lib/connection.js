@@ -10,7 +10,7 @@ const targetHandler = require("./handlers/targetHandler");
 const pageHandler = require("./handlers/pageHandler");
 const emulationHandler = require("./handlers/emulationHandler");
 const cri = require("chrome-remote-interface");
-const isReachable = require("is-reachable");
+const isReachable = require("is-reachable").default;
 const numRetries = defaultConfig.criConnectionRetries;
 const { pluginHooks } = require("./plugins");
 let overlay;

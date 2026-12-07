@@ -22,7 +22,7 @@ const fs = require("fs-extra");
 const path = require("node:path");
 const util = require("node:util");
 const { helper, assert } = require("../helper");
-const ProxyAgent = require("https-proxy-agent");
+const { HttpsProxyAgent } = require("https-proxy-agent");
 const getProxyForUrl = require("proxy-from-env").getProxyForUrl;
 const extractZip = require("./archive");
 
@@ -227,7 +227,7 @@ function createRequestOptions(url, method) {
     const parsedProxyURL = new URL(proxyURL);
     parsedProxyURL.secureProxy = parsedProxyURL.protocol === "https:";
 
-    options.agent = new ProxyAgent(parsedProxyURL);
+    options.agent = new HttpsProxyAgent(parsedProxyURL);
   }
 
   return options;
