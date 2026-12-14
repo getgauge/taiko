@@ -65,6 +65,21 @@ module.exports.emitter = emitter;
 /**
  * Launches a browser with a tab. The browser will be closed when the parent node.js process is closed.<br>
  * Note : `openBrowser` launches the browser in headless mode by default, but when `openBrowser` is called from {@link repl} it launches the browser in headful mode.
+ *
+ * **Connecting to a remote browser**
+ *
+ * When `host`, `port`, or `target` is supplied, Taiko connects to an existing browser instead of launching one. Taiko uses {@link https://github.com/cyrus-and/chrome-remote-interface|chrome-remote-interface}, which expects the remote endpoint to expose Chrome's DevTools HTTP discovery API on `host` and `port`.
+ *
+ * The endpoint must provide:
+ * - `GET /json/protocol` - the Chrome DevTools Protocol description. Taiko requests this before opening the WebSocket connection.
+ * - `GET /json/list` - the list of available targets, when `target` is omitted or is a target ID.
+ *
+ * The discovery requests use HTTP, or HTTPS when `secure` is `true`.
+ *
+ * `target` can be a target ID or a full WebSocket debugger URL such as `wss://chrome.example.com/devtools/browser/<id>`. A WebSocket URL skips `/json/list`, but it does not remove the `/json/protocol` requirement: Taiko still needs the protocol description before it can open the WebSocket.
+ *
+ * This means a forwarding proxy or DevTools host that exposes both `/json/*` and the WebSocket endpoint works, while a hosted browser that provides only a single authenticated WebSocket URL does not work with the default configuration because Taiko cannot fetch `/json/protocol`.
+ *
  * @example
  * await openBrowser({headless: false})
  * @example
@@ -79,15 +94,18 @@ module.exports.emitter = emitter;
  *       '--no-first-run',
  *       '--no-sandbox',
  *       '--no-zygote']}) # These are recommended args that has to be passed when running in docker
+ * @example
+ * // The remote host must expose the DevTools HTTP API (`/json/protocol`) even when `target` is a WebSocket URL.
+ * await openBrowser({host: 'chrome.example.com', port: 9222, secure: true, target: 'wss://chrome.example.com/devtools/browser/<id>'})
  *
  * @param {Object} [options={headless:true}] eg. {headless: true|false, args:['--window-size=1440,900']}
  * @param {boolean} [options.headless=true] - Option to open browser in headless/headful mode.
  * @param {Array<string>} [options.args=[]] - [Chromium browser launch options](https://peter.sh/experiments/chromium-command-line-switches/).
- * @param {string} [options.host='127.0.0.1'] - Remote host to connect to.
- * @param {string} [options.target] - Determines which target the client should interact.(https://github.com/cyrus-and/chrome-remote-interface#cdpoptions-callback)
- * @param {number} [options.port=0] - Remote debugging port, if not given connects to any open port.
- * @param {number} [options.useHostName=false] - If the browser should be called using the hostname itself or with IP address
- * @param {number} [options.secure=false] - HTTPS/WSS frontend. Defaults to false.
+ * @param {string} [options.host='127.0.0.1'] - Remote host that exposes the Chrome DevTools HTTP discovery API.
+ * @param {string} [options.target] - Target ID or WebSocket debugger URL. When omitted, Taiko uses the first page target from `GET /json/list`. A WebSocket URL still requires `GET /json/protocol` on `host` and `port`.
+ * @param {number} [options.port=0] - Remote debugging port for the Chrome DevTools HTTP discovery API.
+ * @param {number} [options.useHostName=false] - Use the configured hostname as-is instead of resolving it to an IP address.
+ * @param {number} [options.secure=false] - Use HTTPS for discovery requests and WSS for the WebSocket connection.
  * @param {boolean} [options.ignoreCertificateErrors=true] - Option to ignore certificate errors.
  * @param {boolean} [options.observe=false] - Option to run each command after a delay. Useful to observe what is happening in the browser.
  * @param {number} [options.observeTime=3000] - Option to modify delay time for observe mode. Accepts value in milliseconds.

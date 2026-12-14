@@ -6567,27 +6567,27 @@
     ],
     "loc": {
       "start": {
-        "line": 54,
+        "line": 55,
         "column": 0,
-        "index": 1748
+        "index": 1787
       },
       "end": {
-        "line": 63,
+        "line": 64,
         "column": 3,
-        "index": 2404
+        "index": 2443
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 64,
+          "line": 65,
           "column": 0,
-          "index": 2405
+          "index": 2444
         },
         "end": {
-          "line": 96,
+          "line": 97,
           "column": 1,
-          "index": 3616
+          "index": 3655
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -6610,17 +6610,17 @@
       {
         "title": "param",
         "name": "attrValuePairs",
-        "lineNumber": 65
+        "lineNumber": 66
       },
       {
         "title": "param",
         "name": "_options",
-        "lineNumber": 65
+        "lineNumber": 66
       },
       {
         "title": "param",
         "name": "args",
-        "lineNumber": 65,
+        "lineNumber": 66,
         "type": {
           "type": "RestType"
         }
@@ -6667,27 +6667,27 @@
           ],
           "loc": {
             "start": {
-              "line": 75,
+              "line": 76,
               "column": 2,
-              "index": 2858
+              "index": 2897
             },
             "end": {
-              "line": 78,
+              "line": 79,
               "column": 5,
-              "index": 2920
+              "index": 2959
             }
           },
           "context": {
             "loc": {
               "start": {
-                "line": 79,
+                "line": 80,
                 "column": 2,
-                "index": 2923
+                "index": 2962
               },
               "end": {
-                "line": 82,
+                "line": 83,
                 "column": 3,
-                "index": 3034
+                "index": 3073
               }
             },
             "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -6826,27 +6826,27 @@
           ],
           "loc": {
             "start": {
-              "line": 84,
+              "line": 85,
               "column": 2,
-              "index": 3038
+              "index": 3077
             },
             "end": {
-              "line": 89,
+              "line": 90,
               "column": 5,
-              "index": 3396
+              "index": 3435
             }
           },
           "context": {
             "loc": {
               "start": {
-                "line": 90,
+                "line": 91,
                 "column": 2,
-                "index": 3399
+                "index": 3438
               },
               "end": {
-                "line": 95,
+                "line": 96,
                 "column": 3,
-                "index": 3614
+                "index": 3653
               }
             },
             "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/elementWrapper/timeFieldWrapper.js"
@@ -7351,6 +7351,237 @@
               "value": " it launches the browser in headful mode."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "Connecting to a remote browser"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "value": "When "
+            },
+            {
+              "type": "inlineCode",
+              "value": "host"
+            },
+            {
+              "type": "text",
+              "value": ", "
+            },
+            {
+              "type": "inlineCode",
+              "value": "port"
+            },
+            {
+              "type": "text",
+              "value": ", or "
+            },
+            {
+              "type": "inlineCode",
+              "value": "target"
+            },
+            {
+              "type": "text",
+              "value": " is supplied, Taiko connects to an existing browser instead of launching one. Taiko uses "
+            },
+            {
+              "type": "link",
+              "url": "https://github.com/cyrus-and/chrome-remote-interface",
+              "title": null,
+              "jsdoc": true,
+              "children": [
+                {
+                  "type": "text",
+                  "value": "chrome-remote-interface"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "value": ", which expects the remote endpoint to expose Chrome's DevTools HTTP discovery API on "
+            },
+            {
+              "type": "inlineCode",
+              "value": "host"
+            },
+            {
+              "type": "text",
+              "value": " and "
+            },
+            {
+              "type": "inlineCode",
+              "value": "port"
+            },
+            {
+              "type": "text",
+              "value": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "value": "The endpoint must provide:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": null,
+          "spread": false,
+          "children": [
+            {
+              "type": "listItem",
+              "spread": false,
+              "checked": null,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "inlineCode",
+                      "value": "GET /json/protocol"
+                    },
+                    {
+                      "type": "text",
+                      "value": " - the Chrome DevTools Protocol description. Taiko requests this before opening the WebSocket connection."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "spread": false,
+              "checked": null,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "inlineCode",
+                      "value": "GET /json/list"
+                    },
+                    {
+                      "type": "text",
+                      "value": " - the list of available targets, when "
+                    },
+                    {
+                      "type": "inlineCode",
+                      "value": "target"
+                    },
+                    {
+                      "type": "text",
+                      "value": " is omitted or is a target ID."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "value": "The discovery requests use HTTP, or HTTPS when "
+            },
+            {
+              "type": "inlineCode",
+              "value": "secure"
+            },
+            {
+              "type": "text",
+              "value": " is "
+            },
+            {
+              "type": "inlineCode",
+              "value": "true"
+            },
+            {
+              "type": "text",
+              "value": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "inlineCode",
+              "value": "target"
+            },
+            {
+              "type": "text",
+              "value": " can be a target ID or a full WebSocket debugger URL such as "
+            },
+            {
+              "type": "inlineCode",
+              "value": "wss://chrome.example.com/devtools/browser/<id>"
+            },
+            {
+              "type": "text",
+              "value": ". A WebSocket URL skips "
+            },
+            {
+              "type": "inlineCode",
+              "value": "/json/list"
+            },
+            {
+              "type": "text",
+              "value": ", but it does not remove the "
+            },
+            {
+              "type": "inlineCode",
+              "value": "/json/protocol"
+            },
+            {
+              "type": "text",
+              "value": " requirement: Taiko still needs the protocol description before it can open the WebSocket."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "value": "This means a forwarding proxy or DevTools host that exposes both "
+            },
+            {
+              "type": "inlineCode",
+              "value": "/json/*"
+            },
+            {
+              "type": "text",
+              "value": " and the WebSocket endpoint works, while a hosted browser that provides only a single authenticated WebSocket URL does not work with the default configuration because Taiko cannot fetch "
+            },
+            {
+              "type": "inlineCode",
+              "value": "/json/protocol"
+            },
+            {
+              "type": "text",
+              "value": "."
+            }
+          ]
         }
       ]
     },
@@ -7358,27 +7589,32 @@
       {
         "title": "example",
         "description": "await openBrowser({headless: false})",
-        "lineNumber": 3
+        "lineNumber": 18
       },
       {
         "title": "example",
         "description": "await openBrowser()",
-        "lineNumber": 5
+        "lineNumber": 20
       },
       {
         "title": "example",
         "description": "await openBrowser({args:['--window-size=1440,900']})",
-        "lineNumber": 7
+        "lineNumber": 22
       },
       {
         "title": "example",
         "description": "await openBrowser({args: [\n     '--disable-gpu',\n      '--disable-dev-shm-usage',\n      '--disable-setuid-sandbox',\n      '--no-first-run',\n      '--no-sandbox',\n      '--no-zygote']}) # These are recommended args that has to be passed when running in docker",
-        "lineNumber": 9
+        "lineNumber": 24
+      },
+      {
+        "title": "example",
+        "description": "// The remote host must expose the DevTools HTTP API (`/json/protocol`) even when `target` is a WebSocket URL.\nawait openBrowser({host: 'chrome.example.com', port: 9222, secure: true, target: 'wss://chrome.example.com/devtools/browser/<id>'})",
+        "lineNumber": 32
       },
       {
         "title": "param",
         "description": "eg. {headless: true|false, args:['--window-size=1440,900']}",
-        "lineNumber": 18,
+        "lineNumber": 36,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7392,7 +7628,7 @@
       {
         "title": "param",
         "description": "Option to open browser in headless/headful mode.",
-        "lineNumber": 19,
+        "lineNumber": 37,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7406,7 +7642,7 @@
       {
         "title": "param",
         "description": "[Chromium browser launch options](https://peter.sh/experiments/chromium-command-line-switches/).",
-        "lineNumber": 20,
+        "lineNumber": 38,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7428,8 +7664,8 @@
       },
       {
         "title": "param",
-        "description": "Remote host to connect to.",
-        "lineNumber": 21,
+        "description": "Remote host that exposes the Chrome DevTools HTTP discovery API.",
+        "lineNumber": 39,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7442,8 +7678,8 @@
       },
       {
         "title": "param",
-        "description": "Determines which target the client should interact.(https://github.com/cyrus-and/chrome-remote-interface#cdpoptions-callback)",
-        "lineNumber": 22,
+        "description": "Target ID or WebSocket debugger URL. When omitted, Taiko uses the first page target from `GET /json/list`. A WebSocket URL still requires `GET /json/protocol` on `host` and `port`.",
+        "lineNumber": 40,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7455,8 +7691,8 @@
       },
       {
         "title": "param",
-        "description": "Remote debugging port, if not given connects to any open port.",
-        "lineNumber": 23,
+        "description": "Remote debugging port for the Chrome DevTools HTTP discovery API.",
+        "lineNumber": 41,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7469,8 +7705,8 @@
       },
       {
         "title": "param",
-        "description": "If the browser should be called using the hostname itself or with IP address",
-        "lineNumber": 24,
+        "description": "Use the configured hostname as-is instead of resolving it to an IP address.",
+        "lineNumber": 42,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7483,8 +7719,8 @@
       },
       {
         "title": "param",
-        "description": "HTTPS/WSS frontend. Defaults to false.",
-        "lineNumber": 25,
+        "description": "Use HTTPS for discovery requests and WSS for the WebSocket connection.",
+        "lineNumber": 43,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7498,7 +7734,7 @@
       {
         "title": "param",
         "description": "Option to ignore certificate errors.",
-        "lineNumber": 26,
+        "lineNumber": 44,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7512,7 +7748,7 @@
       {
         "title": "param",
         "description": "Option to run each command after a delay. Useful to observe what is happening in the browser.",
-        "lineNumber": 27,
+        "lineNumber": 45,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7526,7 +7762,7 @@
       {
         "title": "param",
         "description": "Option to modify delay time for observe mode. Accepts value in milliseconds.",
-        "lineNumber": 28,
+        "lineNumber": 46,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7540,7 +7776,7 @@
       {
         "title": "param",
         "description": "Option to dump IO from browser.",
-        "lineNumber": 29,
+        "lineNumber": 47,
         "type": {
           "type": "OptionalType",
           "expression": {
@@ -7554,7 +7790,7 @@
       {
         "title": "returns",
         "description": null,
-        "lineNumber": 31,
+        "lineNumber": 49,
         "type": {
           "type": "TypeApplication",
           "expression": {
@@ -7577,22 +7813,22 @@
         "index": 2328
       },
       "end": {
-        "line": 97,
+        "line": 115,
         "column": 3,
-        "index": 4422
+        "index": 6085
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 98,
+          "line": 116,
           "column": 0,
-          "index": 4423
+          "index": 6086
         },
         "end": {
-          "line": 133,
+          "line": 151,
           "column": 2,
-          "index": 5672
+          "index": 7335
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -7610,6 +7846,9 @@
       },
       {
         "description": "await openBrowser({args: [\n     '--disable-gpu',\n      '--disable-dev-shm-usage',\n      '--disable-setuid-sandbox',\n      '--no-first-run',\n      '--no-sandbox',\n      '--no-zygote']}) # These are recommended args that has to be passed when running in docker"
+      },
+      {
+        "description": "// The remote host must expose the DevTools HTTP API (`/json/protocol`) even when `target` is a WebSocket URL.\nawait openBrowser({host: 'chrome.example.com', port: 9222, secure: true, target: 'wss://chrome.example.com/devtools/browser/<id>'})"
       }
     ],
     "implements": [],
@@ -7617,7 +7856,7 @@
       {
         "title": "param",
         "name": "options",
-        "lineNumber": 18,
+        "lineNumber": 36,
         "description": {
           "type": "root",
           "children": [
@@ -7641,7 +7880,7 @@
           {
             "title": "param",
             "name": "options.headless",
-            "lineNumber": 19,
+            "lineNumber": 37,
             "description": {
               "type": "root",
               "children": [
@@ -7665,7 +7904,7 @@
           {
             "title": "param",
             "name": "options.args",
-            "lineNumber": 20,
+            "lineNumber": 38,
             "description": {
               "type": "root",
               "children": [
@@ -7709,7 +7948,7 @@
           {
             "title": "param",
             "name": "options.host",
-            "lineNumber": 21,
+            "lineNumber": 39,
             "description": {
               "type": "root",
               "children": [
@@ -7718,7 +7957,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "value": "Remote host to connect to."
+                      "value": "Remote host that exposes the Chrome DevTools HTTP discovery API."
                     }
                   ]
                 }
@@ -7733,7 +7972,7 @@
           {
             "title": "param",
             "name": "options.target",
-            "lineNumber": 22,
+            "lineNumber": 40,
             "description": {
               "type": "root",
               "children": [
@@ -7742,22 +7981,39 @@
                   "children": [
                     {
                       "type": "text",
-                      "value": "Determines which target the client should interact.("
+                      "value": "Target ID or WebSocket debugger URL. When omitted, Taiko uses the first page target from "
                     },
                     {
-                      "type": "link",
-                      "title": null,
-                      "url": "https://github.com/cyrus-and/chrome-remote-interface#cdpoptions-callback",
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "https://github.com/cyrus-and/chrome-remote-interface#cdpoptions-callback"
-                        }
-                      ]
+                      "type": "inlineCode",
+                      "value": "GET /json/list"
                     },
                     {
                       "type": "text",
-                      "value": ")"
+                      "value": ". A WebSocket URL still requires "
+                    },
+                    {
+                      "type": "inlineCode",
+                      "value": "GET /json/protocol"
+                    },
+                    {
+                      "type": "text",
+                      "value": " on "
+                    },
+                    {
+                      "type": "inlineCode",
+                      "value": "host"
+                    },
+                    {
+                      "type": "text",
+                      "value": " and "
+                    },
+                    {
+                      "type": "inlineCode",
+                      "value": "port"
+                    },
+                    {
+                      "type": "text",
+                      "value": "."
                     }
                   ]
                 }
@@ -7774,7 +8030,7 @@
           {
             "title": "param",
             "name": "options.port",
-            "lineNumber": 23,
+            "lineNumber": 41,
             "description": {
               "type": "root",
               "children": [
@@ -7783,7 +8039,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "value": "Remote debugging port, if not given connects to any open port."
+                      "value": "Remote debugging port for the Chrome DevTools HTTP discovery API."
                     }
                   ]
                 }
@@ -7798,7 +8054,7 @@
           {
             "title": "param",
             "name": "options.useHostName",
-            "lineNumber": 24,
+            "lineNumber": 42,
             "description": {
               "type": "root",
               "children": [
@@ -7807,7 +8063,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "value": "If the browser should be called using the hostname itself or with IP address"
+                      "value": "Use the configured hostname as-is instead of resolving it to an IP address."
                     }
                   ]
                 }
@@ -7822,7 +8078,7 @@
           {
             "title": "param",
             "name": "options.secure",
-            "lineNumber": 25,
+            "lineNumber": 43,
             "description": {
               "type": "root",
               "children": [
@@ -7831,7 +8087,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "value": "HTTPS/WSS frontend. Defaults to false."
+                      "value": "Use HTTPS for discovery requests and WSS for the WebSocket connection."
                     }
                   ]
                 }
@@ -7846,7 +8102,7 @@
           {
             "title": "param",
             "name": "options.ignoreCertificateErrors",
-            "lineNumber": 26,
+            "lineNumber": 44,
             "description": {
               "type": "root",
               "children": [
@@ -7870,7 +8126,7 @@
           {
             "title": "param",
             "name": "options.observe",
-            "lineNumber": 27,
+            "lineNumber": 45,
             "description": {
               "type": "root",
               "children": [
@@ -7894,7 +8150,7 @@
           {
             "title": "param",
             "name": "options.observeTime",
-            "lineNumber": 28,
+            "lineNumber": 46,
             "description": {
               "type": "root",
               "children": [
@@ -7918,7 +8174,7 @@
           {
             "title": "param",
             "name": "options.dumpio",
-            "lineNumber": 29,
+            "lineNumber": 47,
             "description": {
               "type": "root",
               "children": [
@@ -8032,27 +8288,27 @@
     ],
     "loc": {
       "start": {
-        "line": 135,
+        "line": 153,
         "column": 0,
-        "index": 5674
+        "index": 7337
       },
       "end": {
-        "line": 142,
+        "line": 160,
         "column": 3,
-        "index": 5805
+        "index": 7468
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 143,
+          "line": 161,
           "column": 0,
-          "index": 5806
+          "index": 7469
         },
         "end": {
-          "line": 154,
+          "line": 172,
           "column": 2,
-          "index": 6133
+          "index": 7796
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -8171,27 +8427,27 @@
     ],
     "loc": {
       "start": {
-        "line": 162,
+        "line": 180,
         "column": 0,
-        "index": 6318
+        "index": 7981
       },
       "end": {
-        "line": 169,
+        "line": 187,
         "column": 3,
-        "index": 6604
+        "index": 8267
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 170,
+          "line": 188,
           "column": 0,
-          "index": 6605
+          "index": 8268
         },
         "end": {
-          "line": 170,
+          "line": 188,
           "column": 57,
-          "index": 6662
+          "index": 8325
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -8315,27 +8571,27 @@
     ],
     "loc": {
       "start": {
-        "line": 193,
+        "line": 211,
         "column": 0,
-        "index": 7126
+        "index": 8789
       },
       "end": {
-        "line": 223,
+        "line": 241,
         "column": 3,
-        "index": 8062
+        "index": 9725
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 225,
+          "line": 243,
           "column": 0,
-          "index": 8064
+          "index": 9727
         },
         "end": {
-          "line": 259,
+          "line": 277,
           "column": 2,
-          "index": 9337
+          "index": 11000
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -8558,27 +8814,27 @@
     ],
     "loc": {
       "start": {
-        "line": 261,
+        "line": 279,
         "column": 0,
-        "index": 9339
+        "index": 11002
       },
       "end": {
-        "line": 291,
+        "line": 309,
         "column": 3,
-        "index": 10466
+        "index": 12129
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 292,
+          "line": 310,
           "column": 0,
-          "index": 10467
+          "index": 12130
         },
         "end": {
-          "line": 299,
+          "line": 317,
           "column": 2,
-          "index": 10704
+          "index": 12367
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -8823,27 +9079,27 @@
     ],
     "loc": {
       "start": {
-        "line": 301,
+        "line": 319,
         "column": 0,
-        "index": 10706
+        "index": 12369
       },
       "end": {
-        "line": 320,
+        "line": 338,
         "column": 3,
-        "index": 11581
+        "index": 13244
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 322,
+          "line": 340,
           "column": 0,
-          "index": 11583
+          "index": 13246
         },
         "end": {
-          "line": 329,
+          "line": 347,
           "column": 2,
-          "index": 11821
+          "index": 13484
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -8998,27 +9254,27 @@
     ],
     "loc": {
       "start": {
-        "line": 331,
+        "line": 349,
         "column": 0,
-        "index": 11823
+        "index": 13486
       },
       "end": {
-        "line": 340,
+        "line": 358,
         "column": 3,
-        "index": 12184
+        "index": 13847
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 342,
+          "line": 360,
           "column": 0,
-          "index": 12186
+          "index": 13849
         },
         "end": {
-          "line": 342,
+          "line": 360,
           "column": 45,
-          "index": 12231
+          "index": 13894
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -9167,27 +9423,27 @@
     ],
     "loc": {
       "start": {
-        "line": 349,
+        "line": 367,
         "column": 0,
-        "index": 12415
+        "index": 14078
       },
       "end": {
-        "line": 358,
+        "line": 376,
         "column": 3,
-        "index": 12765
+        "index": 14428
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 359,
+          "line": 377,
           "column": 0,
-          "index": 12766
+          "index": 14429
         },
         "end": {
-          "line": 366,
+          "line": 384,
           "column": 2,
-          "index": 12993
+          "index": 14656
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -9326,27 +9582,27 @@
     ],
     "loc": {
       "start": {
-        "line": 368,
+        "line": 386,
         "column": 0,
-        "index": 12995
+        "index": 14658
       },
       "end": {
-        "line": 373,
+        "line": 391,
         "column": 3,
-        "index": 13288
+        "index": 14951
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 375,
+          "line": 393,
           "column": 0,
-          "index": 13290
+          "index": 14953
         },
         "end": {
-          "line": 378,
+          "line": 396,
           "column": 2,
-          "index": 13459
+          "index": 15122
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -9362,7 +9618,7 @@
       {
         "title": "param",
         "name": "timezoneId",
-        "lineNumber": 375
+        "lineNumber": 393
       }
     ],
     "properties": [],
@@ -9546,27 +9802,27 @@
     ],
     "loc": {
       "start": {
-        "line": 380,
+        "line": 398,
         "column": 0,
-        "index": 13461
+        "index": 15124
       },
       "end": {
-        "line": 397,
+        "line": 415,
         "column": 3,
-        "index": 14722
+        "index": 16385
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 398,
+          "line": 416,
           "column": 0,
-          "index": 14723
+          "index": 16386
         },
         "end": {
-          "line": 430,
+          "line": 448,
           "column": 2,
-          "index": 15746
+          "index": 17409
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -9975,27 +10231,27 @@
     ],
     "loc": {
       "start": {
-        "line": 432,
+        "line": 450,
         "column": 0,
-        "index": 15748
+        "index": 17411
       },
       "end": {
-        "line": 446,
+        "line": 464,
         "column": 3,
-        "index": 16885
+        "index": 18548
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 447,
+          "line": 465,
           "column": 0,
-          "index": 16886
+          "index": 18549
         },
         "end": {
-          "line": 489,
+          "line": 507,
           "column": 2,
-          "index": 18007
+          "index": 19670
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -10296,27 +10552,27 @@
     ],
     "loc": {
       "start": {
-        "line": 490,
+        "line": 508,
         "column": 0,
-        "index": 18008
+        "index": 19671
       },
       "end": {
-        "line": 495,
+        "line": 513,
         "column": 3,
-        "index": 18191
+        "index": 19854
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 496,
+          "line": 514,
           "column": 0,
-          "index": 18192
+          "index": 19855
         },
         "end": {
-          "line": 518,
+          "line": 536,
           "column": 2,
-          "index": 18871
+          "index": 20534
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -10332,7 +10588,7 @@
       {
         "title": "param",
         "name": "arg",
-        "lineNumber": 496
+        "lineNumber": 514
       },
       {
         "title": "param",
@@ -10461,27 +10717,27 @@
     ],
     "loc": {
       "start": {
-        "line": 520,
+        "line": 538,
         "column": 0,
-        "index": 18873
+        "index": 20536
       },
       "end": {
-        "line": 542,
+        "line": 560,
         "column": 3,
-        "index": 19647
+        "index": 21310
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 543,
+          "line": 561,
           "column": 0,
-          "index": 19648
+          "index": 21311
         },
         "end": {
-          "line": 577,
+          "line": 595,
           "column": 2,
-          "index": 20786
+          "index": 22449
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -10509,7 +10765,7 @@
       {
         "title": "param",
         "name": "identifier",
-        "lineNumber": 543
+        "lineNumber": 561
       },
       {
         "title": "param",
@@ -10655,27 +10911,27 @@
     ],
     "loc": {
       "start": {
-        "line": 579,
+        "line": 597,
         "column": 0,
-        "index": 20788
+        "index": 22451
       },
       "end": {
-        "line": 589,
+        "line": 607,
         "column": 3,
-        "index": 21228
+        "index": 22891
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 590,
+          "line": 608,
           "column": 0,
-          "index": 21229
+          "index": 22892
         },
         "end": {
-          "line": 594,
+          "line": 612,
           "column": 2,
-          "index": 21451
+          "index": 23114
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -10849,27 +11105,27 @@
     ],
     "loc": {
       "start": {
-        "line": 596,
+        "line": 614,
         "column": 0,
-        "index": 21453
+        "index": 23116
       },
       "end": {
-        "line": 603,
+        "line": 621,
         "column": 3,
-        "index": 21594
+        "index": 23257
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 604,
+          "line": 622,
           "column": 0,
-          "index": 21595
+          "index": 23258
         },
         "end": {
-          "line": 608,
+          "line": 626,
           "column": 2,
-          "index": 21777
+          "index": 23440
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -11105,27 +11361,27 @@
     ],
     "loc": {
       "start": {
-        "line": 610,
+        "line": 628,
         "column": 0,
-        "index": 21779
+        "index": 23442
       },
       "end": {
-        "line": 630,
+        "line": 648,
         "column": 3,
-        "index": 22911
+        "index": 24574
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 631,
+          "line": 649,
           "column": 0,
-          "index": 22912
+          "index": 24575
         },
         "end": {
-          "line": 645,
+          "line": 663,
           "column": 2,
-          "index": 23411
+          "index": 25074
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -11549,27 +11805,27 @@
     ],
     "loc": {
       "start": {
-        "line": 647,
+        "line": 665,
         "column": 0,
-        "index": 23413
+        "index": 25076
       },
       "end": {
-        "line": 664,
+        "line": 682,
         "column": 3,
-        "index": 24306
+        "index": 25969
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 665,
+          "line": 683,
           "column": 0,
-          "index": 24307
+          "index": 25970
         },
         "end": {
-          "line": 680,
+          "line": 698,
           "column": 2,
-          "index": 24907
+          "index": 26570
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -11798,27 +12054,27 @@
     ],
     "loc": {
       "start": {
-        "line": 682,
+        "line": 700,
         "column": 0,
-        "index": 24909
+        "index": 26572
       },
       "end": {
-        "line": 689,
+        "line": 707,
         "column": 3,
-        "index": 25038
+        "index": 26701
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 690,
+          "line": 708,
           "column": 0,
-          "index": 25039
+          "index": 26702
         },
         "end": {
-          "line": 701,
+          "line": 719,
           "column": 2,
-          "index": 25521
+          "index": 27184
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -11834,7 +12090,7 @@
       {
         "title": "param",
         "name": "options",
-        "lineNumber": 690,
+        "lineNumber": 708,
         "default": "{}"
       }
     ],
@@ -11966,27 +12222,27 @@
     ],
     "loc": {
       "start": {
-        "line": 702,
+        "line": 720,
         "column": 0,
-        "index": 25522
+        "index": 27185
       },
       "end": {
-        "line": 714,
+        "line": 732,
         "column": 3,
-        "index": 25866
+        "index": 27529
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 715,
+          "line": 733,
           "column": 0,
-          "index": 25867
+          "index": 27530
         },
         "end": {
-          "line": 718,
+          "line": 736,
           "column": 2,
-          "index": 25998
+          "index": 27661
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -12188,27 +12444,27 @@
     ],
     "loc": {
       "start": {
-        "line": 720,
+        "line": 738,
         "column": 0,
-        "index": 26000
+        "index": 27663
       },
       "end": {
-        "line": 732,
+        "line": 750,
         "column": 3,
-        "index": 26415
+        "index": 28078
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 733,
+          "line": 751,
           "column": 0,
-          "index": 26416
+          "index": 28079
         },
         "end": {
-          "line": 737,
+          "line": 755,
           "column": 2,
-          "index": 26575
+          "index": 28238
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -12524,27 +12780,27 @@
     ],
     "loc": {
       "start": {
-        "line": 739,
+        "line": 757,
         "column": 0,
-        "index": 26577
+        "index": 28240
       },
       "end": {
-        "line": 769,
+        "line": 787,
         "column": 3,
-        "index": 28100
+        "index": 29763
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 770,
+          "line": 788,
           "column": 0,
-          "index": 28101
+          "index": 29764
         },
         "end": {
-          "line": 785,
+          "line": 803,
           "column": 2,
-          "index": 28620
+          "index": 30283
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -12950,27 +13206,27 @@
     ],
     "loc": {
       "start": {
-        "line": 787,
+        "line": 805,
         "column": 0,
-        "index": 28622
+        "index": 30285
       },
       "end": {
-        "line": 803,
+        "line": 821,
         "column": 3,
-        "index": 29672
+        "index": 31335
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 804,
+          "line": 822,
           "column": 0,
-          "index": 29673
+          "index": 31336
         },
         "end": {
-          "line": 825,
+          "line": 843,
           "column": 2,
-          "index": 30375
+          "index": 32038
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -13332,27 +13588,27 @@
     ],
     "loc": {
       "start": {
-        "line": 827,
+        "line": 845,
         "column": 0,
-        "index": 30377
+        "index": 32040
       },
       "end": {
-        "line": 839,
+        "line": 857,
         "column": 3,
-        "index": 31213
+        "index": 32876
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 840,
+          "line": 858,
           "column": 0,
-          "index": 31214
+          "index": 32877
         },
         "end": {
-          "line": 846,
+          "line": 864,
           "column": 2,
-          "index": 31435
+          "index": 33098
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -13664,27 +13920,27 @@
     ],
     "loc": {
       "start": {
-        "line": 848,
+        "line": 866,
         "column": 0,
-        "index": 31437
+        "index": 33100
       },
       "end": {
-        "line": 860,
+        "line": 878,
         "column": 3,
-        "index": 32282
+        "index": 33945
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 861,
+          "line": 879,
           "column": 0,
-          "index": 32283
+          "index": 33946
         },
         "end": {
-          "line": 867,
+          "line": 885,
           "column": 2,
-          "index": 32510
+          "index": 34173
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -14133,27 +14389,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1023,
+        "line": 1041,
         "column": 0,
-        "index": 36267
+        "index": 37930
       },
       "end": {
-        "line": 1051,
+        "line": 1069,
         "column": 3,
-        "index": 38410
+        "index": 40073
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1052,
+          "line": 1070,
           "column": 0,
-          "index": 38411
+          "index": 40074
         },
         "end": {
-          "line": 1057,
+          "line": 1075,
           "column": 2,
-          "index": 38634
+          "index": 40297
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -14704,27 +14960,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1059,
+        "line": 1077,
         "column": 0,
-        "index": 38636
+        "index": 40299
       },
       "end": {
-        "line": 1078,
+        "line": 1096,
         "column": 3,
-        "index": 39718
+        "index": 41381
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1079,
+          "line": 1097,
           "column": 0,
-          "index": 39719
+          "index": 41382
         },
         "end": {
-          "line": 1085,
+          "line": 1103,
           "column": 2,
-          "index": 40004
+          "index": 41667
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -15058,27 +15314,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1087,
+        "line": 1105,
         "column": 0,
-        "index": 40006
+        "index": 41669
       },
       "end": {
-        "line": 1102,
+        "line": 1120,
         "column": 3,
-        "index": 40931
+        "index": 42594
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1103,
+          "line": 1121,
           "column": 0,
-          "index": 40932
+          "index": 42595
         },
         "end": {
-          "line": 1109,
+          "line": 1127,
           "column": 2,
-          "index": 41217
+          "index": 42880
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -15411,27 +15667,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1111,
+        "line": 1129,
         "column": 0,
-        "index": 41219
+        "index": 42882
       },
       "end": {
-        "line": 1126,
+        "line": 1144,
         "column": 3,
-        "index": 42089
+        "index": 43752
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1127,
+          "line": 1145,
           "column": 0,
-          "index": 42090
+          "index": 43753
         },
         "end": {
-          "line": 1132,
+          "line": 1150,
           "column": 2,
-          "index": 42341
+          "index": 44004
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -15482,12 +15738,12 @@
       {
         "title": "param",
         "name": "destination",
-        "lineNumber": 1127
+        "lineNumber": 1145
       },
       {
         "title": "param",
         "name": "options",
-        "lineNumber": 1127,
+        "lineNumber": 1145,
         "default": "{}"
       },
       {
@@ -15675,27 +15931,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1134,
+        "line": 1152,
         "column": 0,
-        "index": 42343
+        "index": 44006
       },
       "end": {
-        "line": 1148,
+        "line": 1166,
         "column": 3,
-        "index": 43287
+        "index": 44950
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1149,
+          "line": 1167,
           "column": 0,
-          "index": 43288
+          "index": 44951
         },
         "end": {
-          "line": 1154,
+          "line": 1172,
           "column": 2,
-          "index": 43515
+          "index": 45178
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -15938,27 +16194,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1156,
+        "line": 1174,
         "column": 0,
-        "index": 43517
+        "index": 45180
       },
       "end": {
-        "line": 1168,
+        "line": 1186,
         "column": 3,
-        "index": 44341
+        "index": 46004
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1169,
+          "line": 1187,
           "column": 0,
-          "index": 44342
+          "index": 46005
         },
         "end": {
-          "line": 1174,
+          "line": 1192,
           "column": 2,
-          "index": 44575
+          "index": 46238
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -16300,27 +16556,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1176,
+        "line": 1194,
         "column": 0,
-        "index": 44577
+        "index": 46240
       },
       "end": {
-        "line": 1195,
+        "line": 1213,
         "column": 3,
-        "index": 45924
+        "index": 47587
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1196,
+          "line": 1214,
           "column": 0,
-          "index": 45925
+          "index": 47588
         },
         "end": {
-          "line": 1202,
+          "line": 1220,
           "column": 2,
-          "index": 46195
+          "index": 47858
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -16800,27 +17056,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1204,
+        "line": 1222,
         "column": 0,
-        "index": 46197
+        "index": 47860
       },
       "end": {
-        "line": 1223,
+        "line": 1241,
         "column": 3,
-        "index": 47507
+        "index": 49170
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1224,
+          "line": 1242,
           "column": 0,
-          "index": 47508
+          "index": 49171
         },
         "end": {
-          "line": 1238,
+          "line": 1256,
           "column": 2,
-          "index": 47939
+          "index": 49602
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -17168,27 +17424,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1240,
+        "line": 1258,
         "column": 0,
-        "index": 47941
+        "index": 49604
       },
       "end": {
-        "line": 1253,
+        "line": 1271,
         "column": 3,
-        "index": 48499
+        "index": 50162
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1254,
+          "line": 1272,
           "column": 0,
-          "index": 48500
+          "index": 50163
         },
         "end": {
-          "line": 1259,
+          "line": 1277,
           "column": 2,
-          "index": 48717
+          "index": 50380
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -17274,7 +17530,7 @@
       {
         "title": "param",
         "name": "options",
-        "lineNumber": 1254,
+        "lineNumber": 1272,
         "default": "{}"
       }
     ],
@@ -17493,27 +17749,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1261,
+        "line": 1279,
         "column": 0,
-        "index": 48719
+        "index": 50382
       },
       "end": {
-        "line": 1283,
+        "line": 1301,
         "column": 3,
-        "index": 50040
+        "index": 51703
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1284,
+          "line": 1302,
           "column": 0,
-          "index": 50041
+          "index": 51704
         },
         "end": {
-          "line": 1287,
+          "line": 1305,
           "column": 2,
-          "index": 50183
+          "index": 51846
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -17906,27 +18162,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1307,
+        "line": 1325,
         "column": 0,
-        "index": 50695
+        "index": 52358
       },
       "end": {
-        "line": 1319,
+        "line": 1337,
         "column": 3,
-        "index": 51181
+        "index": 52844
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1320,
+          "line": 1338,
           "column": 0,
-          "index": 51182
+          "index": 52845
         },
         "end": {
-          "line": 1320,
+          "line": 1338,
           "column": 37,
-          "index": 51219
+          "index": 52882
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -18110,27 +18366,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1333,
+        "line": 1351,
         "column": 0,
-        "index": 51553
+        "index": 53216
       },
       "end": {
-        "line": 1340,
+        "line": 1358,
         "column": 3,
-        "index": 51710
+        "index": 53373
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1342,
+          "line": 1360,
           "column": 0,
-          "index": 51712
+          "index": 53375
         },
         "end": {
-          "line": 1347,
+          "line": 1365,
           "column": 2,
-          "index": 51912
+          "index": 53575
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -18354,27 +18610,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1349,
+        "line": 1367,
         "column": 0,
-        "index": 51914
+        "index": 53577
       },
       "end": {
-        "line": 1375,
+        "line": 1393,
         "column": 3,
-        "index": 53457
+        "index": 55120
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1376,
+          "line": 1394,
           "column": 0,
-          "index": 53458
+          "index": 55121
         },
         "end": {
-          "line": 1376,
+          "line": 1394,
           "column": 41,
-          "index": 53499
+          "index": 55162
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -18821,27 +19077,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1385,
+        "line": 1403,
         "column": 0,
-        "index": 53761
+        "index": 55424
       },
       "end": {
-        "line": 1407,
+        "line": 1425,
         "column": 3,
-        "index": 55314
+        "index": 56977
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1408,
+          "line": 1426,
           "column": 0,
-          "index": 55315
+          "index": 56978
         },
         "end": {
-          "line": 1419,
+          "line": 1437,
           "column": 2,
-          "index": 55784
+          "index": 57447
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -19280,27 +19536,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1421,
+        "line": 1439,
         "column": 0,
-        "index": 55786
+        "index": 57449
       },
       "end": {
-        "line": 1437,
+        "line": 1455,
         "column": 3,
-        "index": 56164
+        "index": 57827
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1438,
+          "line": 1456,
           "column": 0,
-          "index": 56165
+          "index": 57828
         },
         "end": {
-          "line": 1459,
+          "line": 1477,
           "column": 2,
-          "index": 56692
+          "index": 58355
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -19512,27 +19768,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1461,
+        "line": 1479,
         "column": 0,
-        "index": 56694
+        "index": 58357
       },
       "end": {
-        "line": 1477,
+        "line": 1495,
         "column": 3,
-        "index": 57067
+        "index": 58730
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1478,
+          "line": 1496,
           "column": 0,
-          "index": 57068
+          "index": 58731
         },
         "end": {
-          "line": 1499,
+          "line": 1517,
           "column": 2,
-          "index": 57598
+          "index": 59261
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -19744,27 +20000,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1501,
+        "line": 1519,
         "column": 0,
-        "index": 57600
+        "index": 59263
       },
       "end": {
-        "line": 1517,
+        "line": 1535,
         "column": 3,
-        "index": 57956
+        "index": 59619
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1518,
+          "line": 1536,
           "column": 0,
-          "index": 57957
+          "index": 59620
         },
         "end": {
-          "line": 1539,
+          "line": 1557,
           "column": 2,
-          "index": 58482
+          "index": 60145
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -19976,27 +20232,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1541,
+        "line": 1559,
         "column": 0,
-        "index": 58484
+        "index": 60147
       },
       "end": {
-        "line": 1557,
+        "line": 1575,
         "column": 3,
-        "index": 58850
+        "index": 60513
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1558,
+          "line": 1576,
           "column": 0,
-          "index": 58851
+          "index": 60514
         },
         "end": {
-          "line": 1579,
+          "line": 1597,
           "column": 2,
-          "index": 59375
+          "index": 61038
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -20242,27 +20498,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1581,
+        "line": 1599,
         "column": 0,
-        "index": 59377
+        "index": 61040
       },
       "end": {
-        "line": 1600,
+        "line": 1618,
         "column": 3,
-        "index": 60154
+        "index": 61817
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1601,
+          "line": 1619,
           "column": 0,
-          "index": 60155
+          "index": 61818
         },
         "end": {
-          "line": 1619,
+          "line": 1637,
           "column": 2,
-          "index": 60821
+          "index": 62484
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -20600,27 +20856,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1621,
+        "line": 1639,
         "column": 0,
-        "index": 60823
+        "index": 62486
       },
       "end": {
-        "line": 1640,
+        "line": 1658,
         "column": 3,
-        "index": 61954
+        "index": 63617
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1641,
+          "line": 1659,
           "column": 0,
-          "index": 61955
+          "index": 63618
         },
         "end": {
-          "line": 1647,
+          "line": 1665,
           "column": 2,
-          "index": 62205
+          "index": 63868
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -20963,27 +21219,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1649,
+        "line": 1667,
         "column": 0,
-        "index": 62207
+        "index": 63870
       },
       "end": {
-        "line": 1668,
+        "line": 1686,
         "column": 3,
-        "index": 62913
+        "index": 64576
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1669,
+          "line": 1687,
           "column": 0,
-          "index": 62914
+          "index": 64577
         },
         "end": {
-          "line": 1673,
+          "line": 1691,
           "column": 2,
-          "index": 63125
+          "index": 64788
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -21014,7 +21270,7 @@
       {
         "title": "param",
         "name": "attrValuePairs",
-        "lineNumber": 1669
+        "lineNumber": 1687
       },
       {
         "title": "param",
@@ -21226,27 +21482,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1675,
+        "line": 1693,
         "column": 0,
-        "index": 63127
+        "index": 64790
       },
       "end": {
-        "line": 1695,
+        "line": 1713,
         "column": 3,
-        "index": 63821
+        "index": 65484
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1696,
+          "line": 1714,
           "column": 0,
-          "index": 63822
+          "index": 65485
         },
         "end": {
-          "line": 1700,
+          "line": 1718,
           "column": 2,
-          "index": 64034
+          "index": 65697
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -21504,27 +21760,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1702,
+        "line": 1720,
         "column": 0,
-        "index": 64036
+        "index": 65699
       },
       "end": {
-        "line": 1721,
+        "line": 1739,
         "column": 3,
-        "index": 64698
+        "index": 66361
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1722,
+          "line": 1740,
           "column": 0,
-          "index": 64699
+          "index": 66362
         },
         "end": {
-          "line": 1726,
+          "line": 1744,
           "column": 2,
-          "index": 64907
+          "index": 66570
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -21790,27 +22046,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1728,
+        "line": 1746,
         "column": 0,
-        "index": 64909
+        "index": 66572
       },
       "end": {
-        "line": 1747,
+        "line": 1765,
         "column": 3,
-        "index": 65645
+        "index": 67308
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1748,
+          "line": 1766,
           "column": 0,
-          "index": 65646
+          "index": 67309
         },
         "end": {
-          "line": 1752,
+          "line": 1770,
           "column": 2,
-          "index": 65870
+          "index": 67533
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -22068,27 +22324,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1754,
+        "line": 1772,
         "column": 0,
-        "index": 65872
+        "index": 67535
       },
       "end": {
-        "line": 1774,
+        "line": 1792,
         "column": 3,
-        "index": 66656
+        "index": 68319
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1775,
+          "line": 1793,
           "column": 0,
-          "index": 66657
+          "index": 68320
         },
         "end": {
-          "line": 1779,
+          "line": 1797,
           "column": 2,
-          "index": 66873
+          "index": 68536
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -22346,27 +22602,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1781,
+        "line": 1799,
         "column": 0,
-        "index": 66875
+        "index": 68538
       },
       "end": {
-        "line": 1800,
+        "line": 1818,
         "column": 3,
-        "index": 67676
+        "index": 69339
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1801,
+          "line": 1819,
           "column": 0,
-          "index": 67677
+          "index": 69340
         },
         "end": {
-          "line": 1801,
+          "line": 1819,
           "column": 37,
-          "index": 67714
+          "index": 69377
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -22626,27 +22882,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1809,
+        "line": 1827,
         "column": 0,
-        "index": 67933
+        "index": 69596
       },
       "end": {
-        "line": 1831,
+        "line": 1849,
         "column": 3,
-        "index": 68838
+        "index": 70501
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1832,
+          "line": 1850,
           "column": 0,
-          "index": 68839
+          "index": 70502
         },
         "end": {
-          "line": 1832,
+          "line": 1850,
           "column": 37,
-          "index": 68876
+          "index": 70539
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -22884,27 +23140,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1840,
+        "line": 1858,
         "column": 0,
-        "index": 69095
+        "index": 70758
       },
       "end": {
-        "line": 1855,
+        "line": 1873,
         "column": 3,
-        "index": 69821
+        "index": 71484
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1856,
+          "line": 1874,
           "column": 0,
-          "index": 69822
+          "index": 71485
         },
         "end": {
-          "line": 1856,
+          "line": 1874,
           "column": 29,
-          "index": 69851
+          "index": 71514
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -23120,27 +23376,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1864,
+        "line": 1882,
         "column": 0,
-        "index": 70054
+        "index": 71717
       },
       "end": {
-        "line": 1882,
+        "line": 1900,
         "column": 3,
-        "index": 70715
+        "index": 72378
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1884,
+          "line": 1902,
           "column": 0,
-          "index": 70717
+          "index": 72380
         },
         "end": {
-          "line": 1884,
+          "line": 1902,
           "column": 29,
-          "index": 70746
+          "index": 72409
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -23387,27 +23643,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1896,
+        "line": 1914,
         "column": 0,
-        "index": 71077
+        "index": 72740
       },
       "end": {
-        "line": 1923,
+        "line": 1941,
         "column": 4,
-        "index": 72191
+        "index": 73854
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1924,
+          "line": 1942,
           "column": 0,
-          "index": 72192
+          "index": 73855
         },
         "end": {
-          "line": 1924,
+          "line": 1942,
           "column": 37,
-          "index": 72229
+          "index": 73892
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -23685,27 +23941,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1953,
+        "line": 1971,
         "column": 0,
-        "index": 73049
+        "index": 74712
       },
       "end": {
-        "line": 1970,
+        "line": 1988,
         "column": 3,
-        "index": 73826
+        "index": 75489
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 1971,
+          "line": 1989,
           "column": 0,
-          "index": 73827
+          "index": 75490
         },
         "end": {
-          "line": 1971,
+          "line": 1989,
           "column": 33,
-          "index": 73860
+          "index": 75523
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -23939,27 +24195,27 @@
     ],
     "loc": {
       "start": {
-        "line": 1979,
+        "line": 1997,
         "column": 0,
-        "index": 74080
+        "index": 75743
       },
       "end": {
-        "line": 2004,
+        "line": 2022,
         "column": 3,
-        "index": 75175
+        "index": 76838
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2005,
+          "line": 2023,
           "column": 0,
-          "index": 75176
+          "index": 76839
         },
         "end": {
-          "line": 2005,
+          "line": 2023,
           "column": 35,
-          "index": 75211
+          "index": 76874
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -24185,27 +24441,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2013,
+        "line": 2031,
         "column": 0,
-        "index": 75435
+        "index": 77098
       },
       "end": {
-        "line": 2029,
+        "line": 2047,
         "column": 3,
-        "index": 76106
+        "index": 77769
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2030,
+          "line": 2048,
           "column": 0,
-          "index": 76107
+          "index": 77770
         },
         "end": {
-          "line": 2034,
+          "line": 2052,
           "column": 2,
-          "index": 76340
+          "index": 78003
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -24416,27 +24672,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2036,
+        "line": 2054,
         "column": 0,
-        "index": 76342
+        "index": 78005
       },
       "end": {
-        "line": 2050,
+        "line": 2068,
         "column": 3,
-        "index": 76961
+        "index": 78624
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2051,
+          "line": 2069,
           "column": 0,
-          "index": 76962
+          "index": 78625
         },
         "end": {
-          "line": 2055,
+          "line": 2073,
           "column": 2,
-          "index": 77207
+          "index": 78870
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -24673,27 +24929,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2057,
+        "line": 2075,
         "column": 0,
-        "index": 77209
+        "index": 78872
       },
       "end": {
-        "line": 2080,
+        "line": 2098,
         "column": 3,
-        "index": 78023
+        "index": 79686
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2081,
+          "line": 2099,
           "column": 0,
-          "index": 78024
+          "index": 79687
         },
         "end": {
-          "line": 2081,
+          "line": 2099,
           "column": 27,
-          "index": 78051
+          "index": 79714
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -24927,27 +25183,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2089,
+        "line": 2107,
         "column": 0,
-        "index": 78230
+        "index": 79893
       },
       "end": {
-        "line": 2099,
+        "line": 2117,
         "column": 3,
-        "index": 78541
+        "index": 80204
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2101,
+          "line": 2119,
           "column": 0,
-          "index": 78543
+          "index": 80206
         },
         "end": {
-          "line": 2113,
+          "line": 2131,
           "column": 2,
-          "index": 78923
+          "index": 80586
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -25117,27 +25373,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2115,
+        "line": 2133,
         "column": 0,
-        "index": 78925
+        "index": 80588
       },
       "end": {
-        "line": 2125,
+        "line": 2143,
         "column": 3,
-        "index": 79238
+        "index": 80901
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2127,
+          "line": 2145,
           "column": 0,
-          "index": 79240
+          "index": 80903
         },
         "end": {
-          "line": 2140,
+          "line": 2158,
           "column": 2,
-          "index": 79640
+          "index": 81303
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -25307,27 +25563,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2142,
+        "line": 2160,
         "column": 0,
-        "index": 79642
+        "index": 81305
       },
       "end": {
-        "line": 2152,
+        "line": 2170,
         "column": 3,
-        "index": 79937
+        "index": 81600
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2154,
+          "line": 2172,
           "column": 0,
-          "index": 79939
+          "index": 81602
         },
         "end": {
-          "line": 2167,
+          "line": 2185,
           "column": 2,
-          "index": 80323
+          "index": 81986
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -25497,27 +25753,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2169,
+        "line": 2187,
         "column": 0,
-        "index": 80325
+        "index": 81988
       },
       "end": {
-        "line": 2179,
+        "line": 2197,
         "column": 3,
-        "index": 80620
+        "index": 82283
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2181,
+          "line": 2199,
           "column": 0,
-          "index": 80622
+          "index": 82285
         },
         "end": {
-          "line": 2194,
+          "line": 2212,
           "column": 2,
-          "index": 81006
+          "index": 82669
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -25687,27 +25943,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2196,
+        "line": 2214,
         "column": 0,
-        "index": 81008
+        "index": 82671
       },
       "end": {
-        "line": 2210,
+        "line": 2228,
         "column": 3,
-        "index": 81535
+        "index": 83198
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2211,
+          "line": 2229,
           "column": 0,
-          "index": 81536
+          "index": 83199
         },
         "end": {
-          "line": 2234,
+          "line": 2252,
           "column": 2,
-          "index": 82256
+          "index": 83919
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -25758,7 +26014,7 @@
       {
         "title": "param",
         "name": "opts",
-        "lineNumber": 2211,
+        "lineNumber": 2229,
         "default": "{offset:30}"
       }
     ],
@@ -25878,27 +26134,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2236,
+        "line": 2254,
         "column": 0,
-        "index": 82258
+        "index": 83921
       },
       "end": {
-        "line": 2247,
+        "line": 2265,
         "column": 3,
-        "index": 82626
+        "index": 84289
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2248,
+          "line": 2266,
           "column": 0,
-          "index": 82627
+          "index": 84290
         },
         "end": {
-          "line": 2270,
+          "line": 2288,
           "column": 2,
-          "index": 83256
+          "index": 84919
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -26061,27 +26317,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2272,
+        "line": 2290,
         "column": 0,
-        "index": 83258
+        "index": 84921
       },
       "end": {
-        "line": 2305,
+        "line": 2323,
         "column": 3,
-        "index": 84340
+        "index": 86003
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2306,
+          "line": 2324,
           "column": 0,
-          "index": 84341
+          "index": 86004
         },
         "end": {
-          "line": 2307,
+          "line": 2325,
           "column": 37,
-          "index": 84424
+          "index": 86087
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -26097,7 +26353,7 @@
       {
         "title": "param",
         "name": "message",
-        "lineNumber": 2306
+        "lineNumber": 2324
       },
       {
         "title": "param",
@@ -26274,27 +26530,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2309,
+        "line": 2327,
         "column": 0,
-        "index": 84426
+        "index": 86089
       },
       "end": {
-        "line": 2343,
+        "line": 2361,
         "column": 3,
-        "index": 85606
+        "index": 87269
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2344,
+          "line": 2362,
           "column": 0,
-          "index": 85607
+          "index": 87270
         },
         "end": {
-          "line": 2345,
+          "line": 2363,
           "column": 38,
-          "index": 85692
+          "index": 87355
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -26310,7 +26566,7 @@
       {
         "title": "param",
         "name": "message",
-        "lineNumber": 2344
+        "lineNumber": 2362
       },
       {
         "title": "param",
@@ -26467,27 +26723,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2347,
+        "line": 2365,
         "column": 0,
-        "index": 85694
+        "index": 87357
       },
       "end": {
-        "line": 2382,
+        "line": 2400,
         "column": 3,
-        "index": 86840
+        "index": 88503
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2383,
+          "line": 2401,
           "column": 0,
-          "index": 86841
+          "index": 88504
         },
         "end": {
-          "line": 2384,
+          "line": 2402,
           "column": 39,
-          "index": 86928
+          "index": 88591
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -26503,7 +26759,7 @@
       {
         "title": "param",
         "name": "message",
-        "lineNumber": 2383
+        "lineNumber": 2401
       },
       {
         "title": "param",
@@ -26642,27 +26898,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2386,
+        "line": 2404,
         "column": 0,
-        "index": 86930
+        "index": 88593
       },
       "end": {
-        "line": 2398,
+        "line": 2416,
         "column": 3,
-        "index": 87321
+        "index": 88984
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2399,
+          "line": 2417,
           "column": 0,
-          "index": 87322
+          "index": 88985
         },
         "end": {
-          "line": 2400,
+          "line": 2418,
           "column": 39,
-          "index": 87405
+          "index": 89068
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -26913,27 +27169,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2402,
+        "line": 2420,
         "column": 0,
-        "index": 87407
+        "index": 89070
       },
       "end": {
-        "line": 2435,
+        "line": 2453,
         "column": 3,
-        "index": 89382
+        "index": 91045
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2436,
+          "line": 2454,
           "column": 0,
-          "index": 89383
+          "index": 91046
         },
         "end": {
-          "line": 2488,
+          "line": 2506,
           "column": 2,
-          "index": 90808
+          "index": 92471
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -27332,27 +27588,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2490,
+        "line": 2508,
         "column": 0,
-        "index": 90810
+        "index": 92473
       },
       "end": {
-        "line": 2498,
+        "line": 2516,
         "column": 3,
-        "index": 91119
+        "index": 92782
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2499,
+          "line": 2517,
           "column": 0,
-          "index": 91120
+          "index": 92783
         },
         "end": {
-          "line": 2499,
+          "line": 2517,
           "column": 37,
-          "index": 91157
+          "index": 92820
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -27368,7 +27624,7 @@
       {
         "title": "param",
         "name": "value",
-        "lineNumber": 2499
+        "lineNumber": 2517
       },
       {
         "title": "param",
@@ -27521,27 +27777,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2501,
+        "line": 2519,
         "column": 0,
-        "index": 91159
+        "index": 92822
       },
       "end": {
-        "line": 2509,
+        "line": 2527,
         "column": 3,
-        "index": 91460
+        "index": 93123
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2510,
+          "line": 2528,
           "column": 0,
-          "index": 91461
+          "index": 93124
         },
         "end": {
-          "line": 2510,
+          "line": 2528,
           "column": 39,
-          "index": 91500
+          "index": 93163
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -27557,7 +27813,7 @@
       {
         "title": "param",
         "name": "value",
-        "lineNumber": 2510
+        "lineNumber": 2528
       },
       {
         "title": "param",
@@ -27709,27 +27965,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2571,
+        "line": 2589,
         "column": 0,
-        "index": 93101
+        "index": 94764
       },
       "end": {
-        "line": 2581,
+        "line": 2599,
         "column": 3,
-        "index": 93413
+        "index": 95076
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2582,
+          "line": 2600,
           "column": 0,
-          "index": 93414
+          "index": 95077
         },
         "end": {
-          "line": 2585,
+          "line": 2603,
           "column": 2,
-          "index": 93567
+          "index": 95230
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -27873,27 +28129,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2587,
+        "line": 2605,
         "column": 0,
-        "index": 93569
+        "index": 95232
       },
       "end": {
-        "line": 2594,
+        "line": 2612,
         "column": 3,
-        "index": 93747
+        "index": 95410
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2595,
+          "line": 2613,
           "column": 0,
-          "index": 93748
+          "index": 95411
         },
         "end": {
-          "line": 2598,
+          "line": 2616,
           "column": 2,
-          "index": 93889
+          "index": 95552
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -28088,27 +28344,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2664,
+        "line": 2682,
         "column": 0,
-        "index": 95747
+        "index": 97410
       },
       "end": {
-        "line": 2685,
+        "line": 2703,
         "column": 3,
-        "index": 97432
+        "index": 99095
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2686,
+          "line": 2704,
           "column": 0,
-          "index": 97433
+          "index": 99096
         },
         "end": {
-          "line": 2686,
+          "line": 2704,
           "column": 37,
-          "index": 97470
+          "index": 99133
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -28799,27 +29055,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2688,
+        "line": 2706,
         "column": 0,
-        "index": 97472
+        "index": 99135
       },
       "end": {
-        "line": 2713,
+        "line": 2731,
         "column": 3,
-        "index": 99764
+        "index": 101427
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2714,
+          "line": 2732,
           "column": 0,
-          "index": 99765
+          "index": 101428
         },
         "end": {
-          "line": 2714,
+          "line": 2732,
           "column": 37,
-          "index": 99802
+          "index": 101465
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -29567,27 +29823,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2917,
+        "line": 2935,
         "column": 0,
-        "index": 103960
+        "index": 105620
       },
       "end": {
-        "line": 2927,
+        "line": 2945,
         "column": 3,
-        "index": 104303
+        "index": 105963
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2928,
+          "line": 2946,
           "column": 0,
-          "index": 104304
+          "index": 105964
         },
         "end": {
-          "line": 2940,
+          "line": 2958,
           "column": 2,
-          "index": 104741
+          "index": 106401
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -29702,27 +29958,27 @@
     ],
     "loc": {
       "start": {
-        "line": 886,
+        "line": 904,
         "column": 0,
-        "index": 32998
+        "index": 34661
       },
       "end": {
-        "line": 896,
+        "line": 914,
         "column": 3,
-        "index": 33267
+        "index": 34930
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 897,
+          "line": 915,
           "column": 0,
-          "index": 33268
+          "index": 34931
         },
         "end": {
-          "line": 903,
+          "line": 921,
           "column": 2,
-          "index": 33449
+          "index": 35112
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -29848,27 +30104,27 @@
     ],
     "loc": {
       "start": {
-        "line": 906,
+        "line": 924,
         "column": 0,
-        "index": 33491
+        "index": 35154
       },
       "end": {
-        "line": 916,
+        "line": 934,
         "column": 3,
-        "index": 33719
+        "index": 35382
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 917,
+          "line": 935,
           "column": 0,
-          "index": 33720
+          "index": 35383
         },
         "end": {
-          "line": 921,
+          "line": 939,
           "column": 2,
-          "index": 33865
+          "index": 35528
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30029,27 +30285,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2512,
+        "line": 2530,
         "column": 0,
-        "index": 91502
+        "index": 93165
       },
       "end": {
-        "line": 2528,
+        "line": 2546,
         "column": 3,
-        "index": 91997
+        "index": 93660
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2530,
+          "line": 2548,
           "column": 0,
-          "index": 91999
+          "index": 93662
         },
         "end": {
-          "line": 2567,
+          "line": 2585,
           "column": 2,
-          "index": 93064
+          "index": 94727
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30129,7 +30385,7 @@
       {
         "title": "param",
         "name": "options",
-        "lineNumber": 2530,
+        "lineNumber": 2548,
         "default": "{}"
       },
       {
@@ -30234,27 +30490,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2600,
+        "line": 2618,
         "column": 0,
-        "index": 93891
+        "index": 95554
       },
       "end": {
-        "line": 2614,
+        "line": 2632,
         "column": 3,
-        "index": 94223
+        "index": 95886
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2622,
+          "line": 2640,
           "column": 0,
-          "index": 94427
+          "index": 96090
         },
         "end": {
-          "line": 2635,
+          "line": 2653,
           "column": 2,
-          "index": 94784
+          "index": 96447
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30330,27 +30586,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2616,
+        "line": 2634,
         "column": 0,
-        "index": 94225
+        "index": 95888
       },
       "end": {
-        "line": 2621,
+        "line": 2639,
         "column": 3,
-        "index": 94426
+        "index": 96089
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2622,
+          "line": 2640,
           "column": 0,
-          "index": 94427
+          "index": 96090
         },
         "end": {
-          "line": 2635,
+          "line": 2653,
           "column": 2,
-          "index": 94784
+          "index": 96447
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30362,7 +30618,7 @@
       {
         "title": "param",
         "name": "id",
-        "lineNumber": 2622
+        "lineNumber": 2640
       },
       {
         "title": "param",
@@ -30488,27 +30744,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2764,
+        "line": 2782,
         "column": 0,
-        "index": 101073
+        "index": 102736
       },
       "end": {
-        "line": 2778,
+        "line": 2796,
         "column": 3,
-        "index": 101322
+        "index": 102985
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2812,
+          "line": 2830,
           "column": 0,
-          "index": 102014
+          "index": 103677
         },
         "end": {
-          "line": 2812,
+          "line": 2830,
           "column": 21,
-          "index": 102035
+          "index": 103698
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30663,27 +30919,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2780,
+        "line": 2798,
         "column": 0,
-        "index": 101324
+        "index": 102987
       },
       "end": {
-        "line": 2799,
+        "line": 2817,
         "column": 3,
-        "index": 101806
+        "index": 103469
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2812,
+          "line": 2830,
           "column": 0,
-          "index": 102014
+          "index": 103677
         },
         "end": {
-          "line": 2812,
+          "line": 2830,
           "column": 21,
-          "index": 102035
+          "index": 103698
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
@@ -30841,27 +31097,27 @@
     ],
     "loc": {
       "start": {
-        "line": 2801,
+        "line": 2819,
         "column": 0,
-        "index": 101808
+        "index": 103471
       },
       "end": {
-        "line": 2810,
+        "line": 2828,
         "column": 3,
-        "index": 102012
+        "index": 103675
       }
     },
     "context": {
       "loc": {
         "start": {
-          "line": 2812,
+          "line": 2830,
           "column": 0,
-          "index": 102014
+          "index": 103677
         },
         "end": {
-          "line": 2812,
+          "line": 2830,
           "column": 21,
-          "index": 102035
+          "index": 103698
         }
       },
       "file": "/home/runner/work/taiko/taiko/packages/taiko/lib/taiko.js"
